@@ -13,7 +13,7 @@ OBS -> Scene Collection -> Import -> C:\SOWBroadcast\SOWBROADCAST.json
 ## Install recomended OBS plugins 
 Timer: https://obsproject.com/forum/resources/ashmanix-countdown-timer.1610/
 
-VLC: https://www.videolan.org/vlc/download-windows.html (not a plugin, but needed for VLC media sources (highlights))
+VLC: https://www.videolan.org/vlc/download-windows.html (needeed for VLC Mrfia)
 
 TextML: https://github.com/dcmouser/obsPlugins/blob/main/jr/obs-textml.zip
 

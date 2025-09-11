@@ -5,7 +5,7 @@ Huge thanks to the people who created [BroadcastGG / OW_Community_Modern](https:
 ## Install
 1. Download & Run [SOWBroadcast-Setup.exe](https://github.com/AlexNB01/SOWBroadcast/releases/download/v1.0.0/SOWBroadcast-Setup.exe).
 2. The app is installed into `C:\SOWBroadcast`
-3. !!Install the fonts at C:\SOWBroadcast\HTML\fonts!!
+3. **!!Install the fonts at C:\SOWBroadcast\HTML\fonts!!**
 4. Always launch the app with launch.bat
 
 ## Add OBS overlays

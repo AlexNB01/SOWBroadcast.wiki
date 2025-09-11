@@ -99,8 +99,6 @@ All overlays are plain HTML/CSS/JS served by the app and updated via SSE.
 - Everything except **banned hero**, **color** and **score** is included.
 
 # Replay
-
-## Workflow
 1. Save the exported clip as:
    `Scoreboard\Replay\Replay Replay.mp4`
 2. SOWBroadcast will copy it to:

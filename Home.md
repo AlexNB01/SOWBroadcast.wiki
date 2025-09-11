@@ -16,8 +16,6 @@ Timer: https://obsproject.com/forum/resources/ashmanix-countdown-timer.1610/
 
 VLC: https://www.videolan.org/vlc/download-windows.html (needeed for VLC Video Source)
 
-TextML: https://github.com/dcmouser/obsPlugins/blob/main/jr/obs-textml.zip
-
 ## Operate
 - Fill **Match** tab (teams, abbreviations, logos, colors, players, bans, maps).
 - Fill **General** tab (FT, host, casters, logos, theme).

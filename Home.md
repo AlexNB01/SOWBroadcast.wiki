@@ -39,7 +39,7 @@ All overlays are plain HTML/CSS/JS served by the app and updated via SSE.
 - 5v5 layout
 - Players 6–8 render as smaller “Sub” cards automatically if names are set.
 
-## Lower thirds
+## Caster screens
 - `singlecam.html`, `duorow.html`, `triorow.html` — clean, minimal, theme-colored edges.
 - Fields: caster names can be edited in the **general tab**.
 

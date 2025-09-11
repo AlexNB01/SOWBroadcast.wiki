@@ -114,8 +114,10 @@ All overlays are plain HTML/CSS/JS served by the app and updated via SSE.
 Correct settings:
 Output -> Replay Buffer
 <img width="787" height="105" alt="image" src="https://github.com/user-attachments/assets/89fb3832-e9c5-4e18-9600-167538baac27" />
+
 Output -> Recording
 <img width="769" height="147" alt="image" src="https://github.com/user-attachments/assets/b246dfd2-b8eb-47a6-9a18-037faa230162" />
+
 Advanced -> Recording
 <img width="769" height="189" alt="image" src="https://github.com/user-attachments/assets/b0123bb3-cd6a-4962-9580-6cf9eee2e9ec" />
 

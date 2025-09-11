@@ -11,7 +11,7 @@
 # Quick Start
 
 ## Install
-1. Download & Run `[SOWBroadcast-Setup.exe](https://github.com/AlexNB01/SOWBroadcast/releases/download/v1.0.0/SOWBroadcast-Setup.exe)`.
+1. Download & Run [SOWBroadcast-Setup.exe](https://github.com/AlexNB01/SOWBroadcast/releases/download/v1.0.0/SOWBroadcast-Setup.exe).
 2. The app is installed into `C:\SOWBroadcast`
 3. Launch the app with launch.bat
 

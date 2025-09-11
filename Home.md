@@ -10,8 +10,10 @@ Huge thanks to the people who created [BroadcastGG / OW_Community_Modern](https:
 ## Add OBS overlays
 OBS -> Scene Collection -> Import -> C:\SOWBroadcast\SOWBROADCAST.json
 
-## Install needed OBS plugins 
-C:\SOWBroadcast\OBS -> drag the obs-plugins folder to C:\Program Files\obs-studio
+## Install recomended OBS plugins 
+Timer: https://obsproject.com/forum/resources/ashmanix-countdown-timer.1610/
+VLC: https://www.videolan.org/vlc/download-windows.html (not a plugin, but needed for VLC media sources (highlights))
+TextML: https://github.com/dcmouser/obsPlugins/blob/main/jr/obs-textml.zip
 
 ## Operate
 - Fill **Match** tab (teams, abbreviations, logos, colors, players, bans, maps).

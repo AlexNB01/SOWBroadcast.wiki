@@ -1,4 +1,4 @@
-Huge thanks to the people who created [BroadcastGG / OW_Community_Modern](https://github.com/BroadcastGG/OW_Community_Modern). This project draws inspiration from their fantastic community broadcast package! Many of my overlay ideas, layout choices, and workflow expectations were shaped by exploring their work.
+Huge thanks to the people who created [BroadcastGG / OW_Community_Modern](https://github.com/BroadcastGG/OW_Community_Modern)! This project draws inspiration from their fantastic community broadcast package! Many of my overlay ideas, layout choices, and workflow expectations were shaped by exploring their work.
 
 # Quick Start
 

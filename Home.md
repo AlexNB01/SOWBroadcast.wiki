@@ -41,7 +41,7 @@ All overlays are HTML/CSS/JS served by the app and updated via SSE.
 - Compact map section at top:
   - Past maps show `{logo} {ABBR} WIN`.
   - Current map shows `{logo} {ABBR} PICK`.
-  - Number of maps equals FT set in **General tab**.
+  - Number of maps set in **General tab**.
 
 ## Team Rosters (`team1.html`, `team2.html`)
 - 5v5 layout.
@@ -101,7 +101,7 @@ All overlays are HTML/CSS/JS served by the app and updated via SSE.
   - Players 6–8 shown as “Substitutes” on rosters.
 
 - **Maps**
-  - Add up to FT maps (1–7 supported).
+  - Add up to maps 7 maps.
   - Per-map fields: Name, scores, pick (T1/T2), completion status, bans (T1/T2).
   - Scoreboard and overlays update dynamically.
 

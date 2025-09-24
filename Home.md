@@ -131,7 +131,7 @@ All overlays are HTML/CSS/JS served by the app and updated via SSE.
 - Select maps shown in draft.html
 
 ## Waiting tab
-- *Videos Directory* — folder with looping videos.  
+- *Videos Directory* — folder with looping videos. Suomi OW highlights can be downloaded from [here](https://drive.google.com/drive/folders/17rejGGozPrFVTmtVFBdsPO31HZsTpOE_?usp=sharing)
 - *Countdown Timer* — set duration (in seconds).  
 - *Texts*:  
   - **Starting Soon**  

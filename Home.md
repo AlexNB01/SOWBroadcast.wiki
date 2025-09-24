@@ -9,7 +9,7 @@ This project draws inspiration from their fantastic community broadcast package.
 
 ## Install
 1. Download & Run [SOWBroadcast-Setup.exe](https://github.com/AlexNB01/SOWBroadcast/releases/download/1.1.0/SOWBroadcast-Setup.exe).
-2. The app installs into `C:\SOWBroadcast`.
+2. The app installs into `C:\SOWBroadcast`. **(DON'T CHANGE THE INSTALLATION FOLDER)**
 3. Always launch the app with **launch.bat**.
 
 ## Add OBS overlays

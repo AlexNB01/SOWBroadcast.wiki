@@ -8,7 +8,7 @@ This project draws inspiration from their fantastic community broadcast package.
 # Quick Start
 
 ## Install
-1. Download & Run [SOWBroadcast-Setup.exe](https://github.com/AlexNB01/SOWBroadcast/releases/download/v1.0.0/SOWBroadcast-Setup.exe).
+1. Download & Run [SOWBroadcast-Setup.exe](https://github.com/AlexNB01/SOWBroadcast/releases/download/1.1.0/SOWBroadcast-Setup.exe).
 2. The app installs into `C:\SOWBroadcast`.
 3. Always launch the app with **launch.bat**.
 

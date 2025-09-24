@@ -59,9 +59,9 @@ All overlays are HTML/CSS/JS served by the app and updated via SSE.
 - Keep Browser Source always loaded for instant playback.
 
 ## Waiting Screens
-- **startingsoon.html** → “Starting Soon” screen:contentReference[oaicite:0]{index=0}  
-- **berightback.html** → “Be Right Back” screen:contentReference[oaicite:1]{index=1}  
-- **thankyouforwatching.html** → “Thank You for Watching” end screen:contentReference[oaicite:2]{index=2}  
+- **startingsoon.html** → “Starting Soon”
+- **berightback.html** → “Be Right Back”
+- **thankyouforwatching.html** → “Thank You for Watching” 
 - Features:  
   - Left column with main text, overlay logo, and optional countdown timer.  
   - Right side video area (1420×799).  
@@ -69,7 +69,7 @@ All overlays are HTML/CSS/JS served by the app and updated via SSE.
   - Optional socials bar at bottom (chips with icons + handles).
 
 ## Draft (`draft.html`)
-- Scoreboard at top:contentReference[oaicite:3]{index=3}.  
+- Scoreboard at top 
 - Map cards grid with picks, wins, and bans.  
 - Supports:
   - Highlighted map picks (team-colored borders).
@@ -79,7 +79,7 @@ All overlays are HTML/CSS/JS served by the app and updated via SSE.
   - Empty-state notes when no maps are set.
 
 ## Maps (`maps.html`)
-- Full-series map overview:contentReference[oaicite:4]{index=4}.  
+- Full-series map overview
 - Each map card:
   - Placeholder when no map is set.
   - Displays per-map score, bans, and winning team highlight.

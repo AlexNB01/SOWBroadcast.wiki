@@ -21,7 +21,7 @@ OBS → Scene Collection → Import → `C:\SOWBroadcast\SOWBROADCAST.json`
 ## Operate
 - Fill **Match tab**: teams, abbreviations, logos, colors, players, bans, maps.  
 - Fill **General tab**: FT, host, casters, logos, theme, status text.  
-- Fill **Draft tab**: map order, per-map results, bans, picks.  
+- Fill **Draft tab**: select map pool shown in draft.html
 - Fill **Waiting tab**: countdowns, waiting texts, and social links.  
 - Click **Update** to push changes.  
 - Use **Swap** to flip teams (includes map picks/scores).  

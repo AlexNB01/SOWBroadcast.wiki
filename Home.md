@@ -94,7 +94,6 @@ All overlays are HTML/CSS/JS served by the app and updated via SSE.
 - **Team 1 / Team 2**
   - *Name*, *Abbreviation*, *Score*, *Team Color*
   - *Load Logo…* (default path `Scoreboard\Temp\Team Logos`)
-  - *Banned Hero* (one per team)
 
 - **Players 1–8**
   - Fields: Name, Role, Hero
@@ -144,7 +143,7 @@ All overlays are HTML/CSS/JS served by the app and updated via SSE.
 
 ## Team Import/Export
 - Per-team export/import: `Scoreboard\Teams\*.json`.
-- Excludes banned hero, color, and score.
+- Excludes color, and score.
 
 # Replay
 1. Save the exported clip as:

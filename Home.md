@@ -23,7 +23,7 @@ OBS → Scene Collection → Import → `C:\SOWBroadcast\SOWBROADCAST.json`
 - Fill **General tab**: Map count, host, casters, logos, theme, status text.  
 - Fill **Draft tab**: select map pool shown in draft.html
 - Fill **Waiting tab**: countdowns, waiting texts, and social links.  
-- Fill **Stantigs**: Groups, teams, logos and results
+- Fill **Standings**: Groups, teams, logos and results
 - Fill **Bracket**: Import teams from standings, load a bracket and fill
 - Click **Update** to push changes.  
 - Use **Swap** to flip teams (includes map picks/scores).  

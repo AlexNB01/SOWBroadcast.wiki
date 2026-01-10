@@ -23,6 +23,8 @@ OBS → Scene Collection → Import → `C:\SOWBroadcast\SOWBROADCAST.json`
 - Fill **General tab**: Map count, host, casters, logos, theme, status text.  
 - Fill **Draft tab**: select map pool shown in draft.html
 - Fill **Waiting tab**: countdowns, waiting texts, and social links.  
+- Fill **Stantigs**: Groups, teams, logos and results
+- Fill **Bracket**: Import teams from standings, load a bracket and fill
 - Click **Update** to push changes.  
 - Use **Swap** to flip teams (includes map picks/scores).  
 - Use **Reset** per tab to clear inputs.  
@@ -42,6 +44,7 @@ All overlays are HTML/CSS/JS served by the app and updated via SSE.
   - Past maps show `{logo} {ABBR} WIN`.
   - Current map shows `{logo} {ABBR} PICK`.
   - Number of maps set in **General tab**.
+- Score strip updates from **Match tab** scores and swap state.
 
 ## Team Rosters (`team1.html`, `team2.html`)
 - 5v5 layout.
@@ -86,6 +89,14 @@ All overlays are HTML/CSS/JS served by the app and updated via SSE.
   - Captions under maps.
   - Supports up to 7 maps.
 
+## Bracket (`bracket.html`)
+- Displays the tournament bracket defined in the **Bracket** tab.
+- Uses imported teams from **Standings** and updates after **Update**.
+
+## Standings (`standings.html`)
+- Shows group tables and results configured in the **Standings** tab.
+- Drives team imports for the **Bracket** tab.
+
 ---
 
 # GUI Reference
@@ -103,6 +114,7 @@ All overlays are HTML/CSS/JS served by the app and updated via SSE.
   - Add up to maps 7 maps.
   - Per-map fields: Name, scores, pick (T1/T2), completion status, bans (T1/T2).
   - Scoreboard and overlays update dynamically.
+  - Feeds match data to `scoreboard.html`, `maps.html`, and `draft.html`.
 
 - **Buttons**
   - **Update** — saves `Scoreboard\Match\*` and pushes updates.
@@ -141,6 +153,16 @@ All overlays are HTML/CSS/JS served by the app and updated via SSE.
 - **Update** — saves waiting screen data.  
 - **Reset** — clears waiting tab fields.
 
+## Standings tab
+- Add groups, teams, logos, and results for `standings.html`.
+- **Update** — writes standings data for overlays and bracket imports.
+- **Reset** — clears standings tab fields.
+
+## Bracket tab
+- Import teams from **Standings**, select a bracket file, and assign teams to slots.
+- **Update** — writes bracket data for `bracket.html`.
+- **Reset** — clears bracket tab fields.
+
 ## Team Import/Export
 - Per-team export/import: `Scoreboard\Teams\*.json`.
 - Excludes color, and score.
@@ -160,7 +182,3 @@ Output -> Recording
 
 Advanced -> Recording
 <img width="769" height="189" alt="image" src="https://github.com/user-attachments/assets/b0123bb3-cd6a-4962-9580-6cf9eee2e9ec" />
-
-
-
-

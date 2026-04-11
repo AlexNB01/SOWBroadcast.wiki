@@ -13,7 +13,7 @@ This project draws inspiration from their fantastic community broadcast package.
 3. Always launch the app with **launch.bat**.
 
 ## Add OBS overlays
-OBS → Scene Collection → Import → `C:\SOWBroadcast\SOWBROADCAST.json`
+OBS → Scene Collection → Import → `C:\SOWBroadcast\sowbroadcastscenes.json`
 
 ## Install recommended OBS plugins
 - [VLC](https://www.videolan.org/vlc/download-windows.html) (needed for VLC Video Source)
@@ -35,7 +35,7 @@ See the **GUI Reference** for field-by-field details.
 
 # Overlays
 
-All overlays are HTML/CSS/JS served by the app and updated via SSE.
+All overlays are HTML/CSS/JS served by the app and updated via SSE. Every overlay animates in/out when OBS switches scenes (fade, slide, or drop depending on the overlay).
 
 ## Scoreboard (`scoreboard.html`)
 - Left/right team slates with logo, name, and team color (defaults: T1 `#55aaff`, T2 `#ff557f`).
@@ -48,11 +48,11 @@ All overlays are HTML/CSS/JS served by the app and updated via SSE.
 
 ## Team Rosters (`team1.html`, `team2.html`)
 - 5v5 layout.
-- Players 6–8 automatically appear as smaller “Subs” if names are set.
+- Players 6–8 automatically appear as smaller "Subs" if names are set.
 
 ## Caster Screens
 - `singlecam.html`, `duorow.html`, `triorow.html` — minimal layouts with theme-colored edges.
-- Caster names are pulled from the **General tab**.
+- Caster names and status text are pulled from the **General tab** and update live via SSE.
 
 ## Transition (`transition.html`)
 - Full-frame splash with a short entrance delay.  
@@ -62,27 +62,31 @@ All overlays are HTML/CSS/JS served by the app and updated via SSE.
 - Keep Browser Source always loaded for instant playback.
 
 ## Waiting Screens
-- **startingsoon.html** → “Starting Soon”
-- **berightback.html** → “Be Right Back”
-- **thankyouforwatching.html** → “Thank You for Watching” 
+- **startingsoon.html** → "Starting Soon"
+- **berightback.html** → "Be Right Back"
+- **thankyouforwatching.html** → "Thank You for Watching"
 - Features:  
   - Left column with main text, overlay logo, and optional countdown timer.  
   - Right side video area (1420×799).  
   - Scrolling ticker below video.  
-  - Optional socials bar at bottom (chips with icons + handles).
+  - Optional socials bar at bottom (chips with icons + full handles).
 
 ## Draft (`draft.html`)
-- Scoreboard at top 
+- Scoreboard at top.
 - Map cards grid with picks, wins, and bans.  
 - Supports:
   - Highlighted map picks (team-colored borders).
   - WIN overlays with gradients + centered logos.
   - Ban icons at corners.
-  - “Pick” badges for selected maps.
+  - "Pick" badges for selected maps.
   - Empty-state notes when no maps are set.
 
+## Map Draft (`MapDraft.html`)
+- Alternative draft view with larger center text on map cards.
+- Same data source as `draft.html`.
+
 ## Maps (`maps.html`)
-- Full-series map overview
+- Full-series map overview.
 - Each map card:
   - Placeholder when no map is set.
   - Displays per-map score, bans, and winning team highlight.
@@ -108,10 +112,10 @@ All overlays are HTML/CSS/JS served by the app and updated via SSE.
 
 - **Players 1–8**
   - Fields: Name, Role, Hero
-  - Players 6–8 shown as “Substitutes” on rosters.
+  - Players 6–8 shown as "Substitutes" on rosters.
 
 - **Maps**
-  - Add up to maps 7 maps.
+  - Add up to 7 maps.
   - Per-map fields: Name, scores, pick (T1/T2), completion status, bans (T1/T2).
   - Scoreboard and overlays update dynamically.
   - Feeds match data to `scoreboard.html`, `maps.html`, and `draft.html`.
@@ -122,14 +126,13 @@ All overlays are HTML/CSS/JS served by the app and updated via SSE.
   - **Reset** — clears only this tab.
 
 ## General tab
-- *Number of Maps* (1–7).
 - *Host*, *Caster 1*, *Caster 2*.
 - *Status text* (shows on overlays like Maps/Draft).
 - *Overlay Logo* and *Transition Logo* (default: `Scoreboard\Temp\Broadcast Logos`).
 - *Color Theme* with 8 slots:
   - Primary → background behind text.
   - Secondary → main text color.
-  - Tertiary → accents, “vs” backgrounds, etc.
+  - Tertiary → accents, "vs" backgrounds, etc.
   - Quaternary → background behind scores in non-ingame scenes.
   - Quinary → bracket/away/social label text.
   - Senary → message font color (away/bracket).
@@ -139,17 +142,16 @@ All overlays are HTML/CSS/JS served by the app and updated via SSE.
 - **Reset** — clears only this tab.
 
 ## Draft tab
-- Select maps shown in draft.html
+- Select maps shown in `draft.html`.
 
 ## Waiting tab
 - *Videos Directory* — folder with looping videos. Suomi OW highlights can be downloaded from [here](https://drive.google.com/drive/folders/17rejGGozPrFVTmtVFBdsPO31HZsTpOE_?usp=sharing)
-- *Countdown Timer* — set duration (in seconds).  
+- *Countdown Timer* — set duration with **+/−** adjustment buttons; colored display shows remaining time. Controls: **Play**, **Stop**, **Reset**.
 - *Texts*:  
   - **Starting Soon**  
   - **Be Right Back**  
   - **Thank You for Watching**  
-- *Socials* — add Twitter, Twitch, YouTube, etc. (shown as chips in overlays).  
-- *Timer Control* — start/stop countdown.  
+- *Socials* — add Twitter, Twitch, YouTube, etc. (shown as chips with full handles in overlays).
 - **Update** — saves waiting screen data.  
 - **Reset** — clears waiting tab fields.
 
@@ -165,7 +167,7 @@ All overlays are HTML/CSS/JS served by the app and updated via SSE.
 
 ## Team Import/Export
 - Per-team export/import: `Scoreboard\Teams\*.json`.
-- Excludes color, and score.
+- Excludes color and score.
 
 # Replay
 1. Save the exported clip as:

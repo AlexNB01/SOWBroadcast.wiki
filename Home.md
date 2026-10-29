@@ -217,19 +217,6 @@ The program answers simple web addresses (use the token shown in the Hotkeys win
 
 Keep the replay browser source always loaded for instant playback. The Go-live check warns you if the recording folder is wrong.
 
-Correct OBS settings:
-
-Output → Replay Buffer
-<img width="787" height="105" alt="image" src="https://github.com/user-attachments/assets/89fb3832-e9c5-4e18-9600-167538baac27" />
-
-Output → Recording
-<img width="769" height="147" alt="image" src="https://github.com/user-attachments/assets/b246dfd2-b8eb-47a6-9a18-037faa230162" />
-
-Advanced → Recording
-<img width="769" height="189" alt="image" src="https://github.com/user-attachments/assets/b0123bb3-cd6a-4962-9580-6cf9eee2e9ec" />
-
----
-
 # Troubleshooting
 
 - **An overlay doesn't change**: press the right **Update** button (check the *Unsent changes* marker). In OBS, right-click the browser source → *Refresh* if you changed scenes while the program was closed.

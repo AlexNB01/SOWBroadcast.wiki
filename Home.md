@@ -10,7 +10,7 @@ SOW Broadcast is a native Windows program (C#, .NET 8, Avalonia) from Suomi OW r
 # Quick Start
 
 ## Install
-1. Download [SOWBroadcast-Setup-3.0.0.exe](https://github.com/AlexNB01/SOWBroadcast/releases/download/v3.0/SOWBroadcast-Setup-3.0.0.exe) and run it.
+1. Download [SOWBroadcast-Setup-3.1.0.exe](https://github.com/AlexNB01/SOWBroadcast/releases/download/v3.1.0/SOWBroadcast-Setup-3.1.0.exe) and run it.
 2. Pick the installation folder. The default is `C:\SOW Broadcast`; you can choose any other folder.
 3. Choose **Program and music library** (includes the background music for the OBS scenes) or **Program only**.
 4. Start **SOW Broadcast** from the Start menu or the desktop icon.
